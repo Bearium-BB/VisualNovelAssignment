@@ -16,6 +16,11 @@ public class GameplayGameManager : MonoBehaviour
     //Updates this variable when reading is blocking
     public bool isBlocking => currentOverlay != null;
 
+    bool overlayAllowsDrag;
+
+    public bool canDrag => currentOverlay == null || overlayAllowsDrag;
+
+
     void Awake()
     {
 
@@ -29,25 +34,19 @@ public class GameplayGameManager : MonoBehaviour
 
     }
 
-    public bool TryOpen(GameObject overlay)
+    public bool TryOpen(GameObject overlay, bool allowDragging = false)
     {
-
-        if (overlay == null) 
-        {
-            return false;
-        }
-        if (currentOverlay == overlay)
-        {
-            return true;
-        }
+        if (overlay == null) return false;
+        if (currentOverlay == overlay) return true;
 
         if (currentOverlay != null)
         {
-            if (!replaceCurrentOverlay) return false;   
+            if (!replaceCurrentOverlay) return false;
             currentOverlay.SetActive(false);
         }
 
         currentOverlay = overlay;
+        overlayAllowsDrag = allowDragging;
         currentOverlay.SetActive(true);
         return true;
     }

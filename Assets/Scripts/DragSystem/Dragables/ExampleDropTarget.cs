@@ -5,7 +5,7 @@ public class ExampleDropTarget : MonoBehaviour, IDropTarget
 {
     [SerializeField] string neededItemName;
     [SerializeField] UnityEvent onCorrectItem;
-    public void OnDropped(Item item, Vector3 worldPoint)
+    public void OnDropped(Item item, GameObject gameObject)
     {
 
         if (item.itemSO.GetItemName() == neededItemName)

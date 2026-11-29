@@ -33,7 +33,7 @@ public class PlayerDragController : MonoBehaviour
         InputAction click = controls.UI.Click;
 
         //We'll try to pick something up if the mouse was pressed. 
-        if (click.WasPressedThisFrame() && !(GameplayGameManager.instance != null && GameplayGameManager.instance.isBlocking))
+        if (click.WasPressedThisFrame() && (GameplayGameManager.instance == null || GameplayGameManager.instance.canDrag))
             TryPickUp(screenPos);
 
         //If we're currently dragging something, we'll update its position.
