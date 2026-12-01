@@ -34,9 +34,9 @@ public class PlayerKeypadController : MonoBehaviour
         RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 1000f);
         if (hit.collider == null) return;
 
-        // Check if the hit object has a component that implements KeypadManager
-        KeypadManager keypadManager = hit.collider.GetComponentInParent<KeypadManager>();
-        if (keypadManager != null)
-            keypadManager.Open();
+        // Check if the hit object has a component that implements KeypadTrigger
+        KeypadTrigger keypadTrigger = hit.collider.GetComponentInParent<KeypadTrigger>();
+        if (keypadTrigger != null)
+            keypadTrigger.OpenKeypad();
     }
 }
