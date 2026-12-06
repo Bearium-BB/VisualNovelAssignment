@@ -1,0 +1,50 @@
+﻿title: ActFour
+---
+Judge: Finally, your most heinous crime. Murder
+
+Shoebill: If you are going to say I murdered one of Dr. Time’s minions because they died in the hospital you are wrong. I checked on all those guys and they were all alive.
+
+Judge: No. You are accused of murdering a mother and her child.
+
+Shoebill: Excuse me? I have never killed anyone let alone an innocent mother and child!
+
+Judge: Oh, but you did.
+Judge: Just like your other crimes. This murdered happened on June 10, 1959.
+
+Shoebill: And how exactly do you propose I killed them? My actions and whereabouts have all been clearly stated and agreed upon. So when and how exactly did I kill them?
+
+Judge: No, I’ll admit your hands did not directly kill those innocents. But just as a bullet may be what kills a man, it was the one who pulled the trigger that committed the crime.
+
+Shoebill: Get on with it already.
+
+Judge: As we already established, you set the bombs off early. I also agree with you that the area had been evacuated. However, there was something that you could not account for. A young boy forgetting his favourite toy and thinking there was more time.
+
+Shoebill: Oh no. Please no.
+
+Judge: That boy ran inside with his mother in pursuit and then you triggered the explosion. The building collapsed and the mother and son died.
+Judge: So please tell me did you kill my wife and child?
+
+Shoebill: Wait hold on, YOUR WIFE AND CHILD, so that's why you are doing this. You have some kind of vendetta agai-
+
+Judge: DID YOU KILL THEM!
+
+-> No
+    <<jump NoActFour>>
+-> Yes
+    <<jump YesActFour>>
+===
+
+title: NoActFour
+---
+Shoebill: I didn’t kill them. They ran back into a building that they knew was dangerous.
+===
+
+title: YesActFour
+---
+Shoebill: Yes. I killed them. I set the bombs off. It is my fault.
+===
+
+title: ContinueActFour
+---
+Judge: Very well. This trial is over. I will be back shortly with your sentence.
+===

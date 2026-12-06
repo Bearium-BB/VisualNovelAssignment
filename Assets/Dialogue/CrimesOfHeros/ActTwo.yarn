@@ -1,0 +1,68 @@
+﻿title: ActTwo
+---
+Judge: Alright. Let us begin with the first crime you are accused of. Destruction of property.
+Judge: On June 10, 1959, Dr. Time set bombs across the city. Most of these bombs were thankfully deactivated. All the bombs except those located in Elder Green. Is this correct?
+
+Shoebill: Yes.
+
+Judge: According to Dr. Time’s broadcasts the bombs were all set to go off at 2:30 pm. However, the bombs in Elder Green went off at 1 pm. Is this correct?
+
+Shoebill: Yes.
+
+Judge: Do you know why that is?
+
+Shoebill: They went off early because I set them off early.
+
+Judge: Now why would you do that? There was time. Bomb squads had managed to disable all the other bombs in time and were on their way. So WHY?
+
+Shoebill: Dr. Time is a mastermind. Everything with him goes exactly to plan. I wanted to catch him off guard. Shock him and give me the time I needed to find him. And besides there was no way to stop this bomb. There was a malfunction.”
+
+Judge: And who decided that? You? Are you a bomb expert now?
+
+-> No
+    <<jump NoActTwo>>
+-> Yes (Lie)
+    <<jump YesActTwo>>
+===
+
+title: NoActTwo
+---
+Shoebill: I did and no, I’m not professional, but I believe I know enough to know there was no way to stop it.
+<<jump ContinueActTwo>>
+===
+
+title: YesActTwo
+---
+Shoebill: Of course I'm an expert, I would not have made that choice otherwise.
+<<jump ContinueActTwo>>
+===
+
+title: ContinueActTwo
+---
+Judge: Hypothetically, let’s say you were wrong. The bomb was able to be stopped. Would you have still set the bombs off early.
+
+Shoebill: Yes I would.
+
+Judge: And the destruction of Elder Green was worth it?
+
+Shoebill: It was a necessary loss and besides no one was hurt. I made sure the buildings were evacuated, and the buildings were falling apart as it is.
+
+Judge: No one was hurt? Maybe not physically but innocent people lost their homes, their livelihoods, their possessions. The people of Elder Green never had much and yet you deemed the loss of what we did have to be worthwhile.
+
+Shoebill: What are you talking about? The mayor told me the city was going to rebuild everything. They said the people would be looked after.
+
+Judge: HA! And you believed that? Son, this city is as corrupt as they come. Fixing Elder Green was never going to happen. No one cares about us, if they even think about us, it is to wonder why we are still here. Anything that has been rebuilt has been by our own hands using what little funds we have.
+
+Shoebill: What are you talking about? I saw the funds for myself. There’s no way that much money was taken without anyone caring.
+
+Judge: In most cases you would be right. But this is Elder Green we are talking about. The stain of Eizen. Even if someone saw and wasn’t corrupt themselves, what do they care about? Eizen would be better off without Elder Green, they would say.
+
+Shoebill: I don’t believe that. I can’t believe that. I will ensure that things go right this time.
+
+Judge: Son, you had five years to do that. Even you yourself, a self-described hero and saviour of our fair city, didn’t care to look.
+
+Shoebill: I know, and I am sorry. I promise this time-
+
+Judge: Enough! Your words and promises are nothing to me. I have had enough of this nonsense.
+Judge: We will adjourn for a moment. When I return, the next crime will be presented.
+===

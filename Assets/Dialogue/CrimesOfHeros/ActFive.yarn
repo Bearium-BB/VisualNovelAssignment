@@ -1,0 +1,60 @@
+﻿title: ActFive
+---
+Judge: How do you plead?
+-> Innocent
+    <<jump Innocent>>
+-> Guilty
+    <<jump Guilty>>
+===
+
+title: Innocent
+---
+Shoebill: Innocent. I am a hero. Anything that happened was necessary or an accident that was not my fault.
+
+Judge: Do you feel no remorse for your actions?
+
+Shoebill: As I said it was all for the greater good. I have no regrets for my actions. All I regret is the actions of others.
+
+Judge: Then you leave me no choice. You will stay here until you learn to take better care.
+===
+
+title: Guilty
+---
+Shoebill: I need to face judgement for the wrongs I have done. Just as any other criminal I have stopped.
+
+Judge: Very well.
+
+Shoebill: So, now what’s going to happen? You are right I am a criminal just like those I fight against. So, what are you going to do?
+
+Judge: Well the way I see it we have two choices. The first is you retire. No more being a vigilante or playing the hero.
+Judge: Or two. I let you go.
+
+Shoebill: Let me go? After all this. After all I have done you would let me go, even though you still see me as a criminal?
+
+Judge: <i>*sigh</i> Yes. Cause for all the wrongs you have committed I have to admit that you have done some good for this city. You have given people hope.
+Judge: However, if you choose option 2, you will promise to be careful, to do better, and watch out for people like me and my family.
+Judge: Regardless of your choice, you will tell me who you really are so that there is someone keeping an eye on you to ensure you do not break whatever promise you make.
+Judge: So what will it be? Option 1 or option 2?
+-> Retire
+    <<jump Retire>>
+-> Be better
+    <<jump BeBetter>>
+===
+
+title: Retire
+---
+Judge: Very well.
+
+Daniel: My name is Daniel Aguire.
+
+Judge: Give me your mask and go. Never try to be the hero again.
+===
+
+title: BeBetter
+---
+Judge: Very well.
+
+Shoebill: My name is Daniel Aguire.
+
+Judge: Then go Shoebill and be a better Hero. One for the people.
+===
