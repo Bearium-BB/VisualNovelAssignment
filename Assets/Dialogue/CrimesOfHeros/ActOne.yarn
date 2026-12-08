@@ -1,0 +1,74 @@
+﻿title: ActOne
+---
+Shoebill: Where...
+Shoebill: Where am I?
+
+Mysterious Man: Do you know why you are here?
+
+Shoebill: What? What are you talking about? Who are you?
+
+Mysterious Man: Do you know why you are here?
+
+-> No
+    <<jump NoActOne>>
+-> Yes (Lie)
+    <<jump YesActOne>>
+===
+
+title: NoActOne
+---
+Shoebill: No, tell me!
+
+Mysterious Man: Disappointing. You don’t even know what you have done.
+<<jump ContinueActOne>>
+===
+
+title: YesActOne
+---
+Shoebill: Yes, of course!
+
+Mysterious Man: Disappointing. I at least thought you were above lying.
+<<jump ContinueActOne>>
+===
+
+title: ContinueActOne
+---
+Mysterious Man: You are here to stand trial for your crimes against the people of this city.
+
+Shoebill: Wha-
+
+Mysterious Man: You are charged with Destruction of Property,-
+
+Shoebill: Hold on a mome-
+
+Mysterious Man: Aggravated assault, - 
+
+Shoebill: Assault! 
+Shoebill: Okay maybe. But they-
+
+Mysterious Man: And finally...
+Mysterious Man: Murder.
+
+Shoebill: What are you talking about? I’ve never killed anyone! I save people! I’m a HERO!
+
+Mysterious Man: You call yourself a hero? Sure, have you saved people and stopped many evildoers from destroying the city and killing thousands? Yes. However, your acts of heroism do not excuse your actions that have hurt and destroyed the lives of many innocent people in our city.
+
+Shoebill: Listen, I’m sure you have been through a lot, but I do not understand what you are talking about. This city has only gotten better since I started fighting. So, please can we talk this out with me being tied up?
+
+Mysterious Man: <i>*sigh*</i> I represent the innocents hurt by your heroics and thus I will serve as your judge, jury, and punisher. Going forward you may refer to me as Judge. Do you have anything to add before we start?
+
+Shoebill: <i>This guy doesn’t sound evil… He sounds sincere. If I want to help this city I need to listen to its people. I better go along with it.</i>
+Shoebill: No, let’s do this.
+
+Judge: Good. Before we start, please identify yourself, are you or are you not the so-called hero that goes by the name of Shoebill?
+
+Shoebill: I am.
+
+Judge: Good. You are accused of destruction of property, assault causing bodily harm, and murder on June 10, 1959, in the city of Eizen.
+Judge: Guilty or not guilty, how do you plead?
+
+Shoebill: <i>June 10, 1959. June 10, 1959… That’s the day I stopped Dr. Time from destroying half the city. What is this guy talking about?</i>
+Shoebill: Not guilty.
+
+Judge: Very well. We will now take a short break to prepare the first piece of evidence. I will return shortly.
+===
