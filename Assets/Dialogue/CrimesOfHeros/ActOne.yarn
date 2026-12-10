@@ -1,5 +1,6 @@
 ﻿title: ActOne
 ---
+<<set_background_image BackgroundBlack_0 0.75>>
 Shoebill: Where...
 Shoebill: Where am I?
 
@@ -17,9 +18,14 @@ Mysterious Man: Do you know why you are here?
 
 title: NoActOne
 ---
+<<set_background_image TestBackground_0 1>>
+
 Shoebill: No, tell me!
 
 Mysterious Man: Disappointing. You don’t even know what you have done.
+
+<<set_background_image BackgroundBlack_0 0.75>>
+
 <<jump ContinueActOne>>
 ===
 
@@ -71,4 +77,6 @@ Shoebill: <i>June 10, 1959. June 10, 1959… That’s the day I stopped Dr. Time
 Shoebill: Not guilty.
 
 Judge: Very well. We will now take a short break to prepare the first piece of evidence. I will return shortly.
+
+<<stop>>
 ===

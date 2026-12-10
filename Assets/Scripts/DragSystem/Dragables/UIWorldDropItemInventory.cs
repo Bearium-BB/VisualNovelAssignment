@@ -38,6 +38,7 @@ public class UIWorldDropItemInventory : MonoBehaviour,IDragable
         {
             SetItem(new Item(itemSO));
         }
+
     }
 
     public void OnDragStart(Vector3 worldPoint)
@@ -83,7 +84,6 @@ public class UIWorldDropItemInventory : MonoBehaviour,IDragable
         if (hit2D.collider != null)
         {
             HandleDrop(hit2D.collider.gameObject, hit2D.point);
-            return;
         }
 
         // No valid drop target found
