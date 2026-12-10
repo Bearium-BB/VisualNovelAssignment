@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Key2
   m_EditorClassIdentifier: Assembly-CSharp::ItemSO
   itemName: Key2
-  sprite: {fileID: 5962689061485224524, guid: a5fba68bb671a334eb03f748aecc035a, type: 3}
+  sprite: {fileID: 1095141833252711340, guid: 1493556f56af9184a97f108cfdeecb9c, type: 3}
   itemDescription: 
