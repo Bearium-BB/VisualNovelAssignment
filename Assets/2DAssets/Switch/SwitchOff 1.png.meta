@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f01bc9167eb658541a2dd317aa626d4c
+guid: 45c8c6b86efd8644ab6079596853bf72
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5666896106586045801
-    second: SwitchOff_0
+      213: 7565313360295534861
+    second: SwitchOff 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SwitchOff_0
+      name: SwitchOff 1_0
       rect:
         serializedVersion: 2
         x: 193
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 96dfa140cfbd4ae40800000000000000
-      internalID: 5666896106586045801
+      spriteID: d01aeee1b646df860800000000000000
+      internalID: 7565313360295534861
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SwitchOff_0: 5666896106586045801
+      SwitchOff 1_0: 7565313360295534861
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

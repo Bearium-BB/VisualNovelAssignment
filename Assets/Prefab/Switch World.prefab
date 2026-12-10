@@ -175,7 +175,7 @@ MonoBehaviour:
         m_MethodName: set_sprite
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 5666896106586045801, guid: f01bc9167eb658541a2dd317aa626d4c, type: 3}
+          m_ObjectArgument: {fileID: 7565313360295534861, guid: 45c8c6b86efd8644ab6079596853bf72, type: 3}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
