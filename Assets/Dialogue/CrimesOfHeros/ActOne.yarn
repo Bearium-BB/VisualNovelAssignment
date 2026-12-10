@@ -1,6 +1,6 @@
 ﻿title: ActOne
 ---
-<<portrait left Hero_Talk_0>>
+<<portrait left Hero_Talk>>
 <<portrait right kdnp_talk_0>>
 <<set_background_image BackgroundBlack_0 0.75>>
 Shoebill: Where...
